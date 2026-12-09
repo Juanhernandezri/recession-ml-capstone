@@ -1,0 +1,5 @@
+,CAGR,Volatility,Sharpe,Max drawdown,Calmar,Turnover / yr,Avg equity weight,Sharpe diff. p-value vs B&H
+Buy & hold equity,0.1173,0.1546,0.5947,-0.5031,0.2331,0.0,1.0,
+60/40 equity/bonds,0.0963,0.0966,0.6786,-0.286,0.3368,0.0,0.6,0.0454
+Probit (term spread) – switch,0.1114,0.1477,0.5789,-0.5031,0.2214,0.24,0.908,0.7404
+XGBoost – switch,0.1037,0.1301,0.5828,-0.2985,0.3472,0.768,0.778,0.8945

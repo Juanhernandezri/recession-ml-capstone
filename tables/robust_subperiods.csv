@@ -1,0 +1,19 @@
+,Period,Strategy,Sharpe,CAGR,Max drawdown
+0,1985–1999,Buy & hold equity,0.8119,0.1778,-0.2985
+1,1985–1999,60/40 equity/bonds,0.9049,0.1481,-0.1791
+2,1985–1999,Probit (term spread) – switch,0.8119,0.1778,-0.2985
+3,1985–1999,XGBoost – switch,0.66,0.1495,-0.2985
+4,1985–1999,AUC Probit (term spread),0.7648,,
+5,1985–1999,AUC XGBoost,0.8092,,
+6,2000–2012,Buy & hold equity,0.0851,0.0217,-0.5031
+7,2000–2012,60/40 equity/bonds,0.2797,0.0445,-0.286
+8,2000–2012,Probit (term spread) – switch,0.0621,0.0185,-0.5031
+9,2000–2012,XGBoost – switch,0.4879,0.0753,-0.2759
+10,2000–2012,AUC Probit (term spread),0.7323,,
+11,2000–2012,AUC XGBoost,0.8941,,
+12,2013–2026,Buy & hold equity,0.9015,0.1482,-0.2484
+13,2013–2026,60/40 equity/bonds,0.8163,0.0916,-0.2107
+14,2013–2026,Probit (term spread) – switch,0.891,0.1334,-0.2484
+15,2013–2026,XGBoost – switch,0.5774,0.0823,-0.2484
+16,2013–2026,AUC Probit (term spread),0.7994,,
+17,2013–2026,AUC XGBoost,0.7538,,

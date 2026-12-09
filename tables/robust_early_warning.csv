@@ -1,0 +1,8 @@
+Model,AUC,Brier,Hit rate,False alarm rate
+Probit (term spread),0.8782,0.1051,0.3333,0.0759
+Logit,0.8636,0.1325,0.6042,0.1215
+Elastic net,0.8823,0.1002,0.5417,0.1013
+Random forest,0.77,0.119,0.375,0.1063
+XGBoost,0.8235,0.1328,0.5,0.1367
+Neural net,0.7939,0.1275,0.5417,0.1089
+ML average,0.8398,0.1109,0.5417,0.119

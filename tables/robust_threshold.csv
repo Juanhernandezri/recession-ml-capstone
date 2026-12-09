@@ -1,0 +1,11 @@
+,Threshold,Strategy,Sharpe,CAGR,Max drawdown
+0,0.3,Probit (term spread) – switch,0.4807,0.0864,-0.4773
+1,0.3,XGBoost – switch,0.5429,0.0946,-0.2985
+2,0.4,Probit (term spread) – switch,0.5649,0.1034,-0.5031
+3,0.4,XGBoost – switch,0.5524,0.0974,-0.2985
+4,0.5,Probit (term spread) – switch,0.5789,0.1114,-0.5031
+5,0.5,XGBoost – switch,0.5828,0.1037,-0.2985
+6,0.6,Probit (term spread) – switch,0.5535,0.1088,-0.5031
+7,0.6,XGBoost – switch,0.4974,0.0943,-0.3104
+8,0.7,Probit (term spread) – switch,0.5897,0.1159,-0.5031
+9,0.7,XGBoost – switch,0.5561,0.105,-0.3248
