@@ -4,7 +4,7 @@
 
 Juan Hernández Rivadeneira · AI for Finance · MiF AG-2 · Capstone project (Type A, free application)
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/[your-username]/recession-ml-capstone/blob/main/recession_forecasting.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Juanhernandezri/recession-ml-capstone/blob/main/recession_forecasting.ipynb)
 
 ---
 
